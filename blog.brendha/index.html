@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog de Esportes - Brendha</title>
+</head>
+<body>
+
+    <header>
+        <h1>Blog de Esportes da Brendha</h1>
+        <p>Aluna: Brendha | Idade: 14 anos | Escola: Dom Bosco</p>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Tudo Sobre Handebol</h2>
+            <p>O handebol é um esporte de equipe muito dinâmico onde os jogadores usam as mãos para passar a bola e tentar fazer gols no gol adversário.</p>
+            
+            <img src="https://via.placeholder.com/400x250" alt="Imagem de jogo de handebol">
+        </section>
+
+        <section>
+            <h2>Regras Básicas</h2>
+            <ul>
+                <li>Cada time joga com 7 jogadores (6 na linha e 1 goleiro).</li>
+                <li>Não pode dar mais de 3 passos com a bola na mão sem quicar.</li>
+                <li>O jogo é dividido em dois tempos de 30 minutos (no profissional).</li>
+                <li>Não vale usar os pés para tocar na bola (exceto o goleiro na área).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Por que eu gosto deste esporte?</h2>
+            <p>Acho o handebol um esporte muito rápido, divertido de assistir e excelente para praticar com os amigos na aula de Educação Física.</p>
+        </section>
+
+        <!-- Área de Reações -->
+        <section>
+            <h3>Deixe sua reação:</h3>
+            
+            <button onclick="aumentarJoinha()">👍 <span id="qtd-joinha">0</span></button>
+            <button onclick="aumentarCoracao()">❤️ <span id="qtd-coracao">0</span></button>
+
+            <script>
+                let joinhas = 0;
+                let coracoes = 0;
+
+                function aumentarJoinha() {
+                    joinhas = joinhas + 1;
+                    document.getElementById("qtd-joinha").innerText = joinhas;
+                }
+
+                function aumentarCoracao() {
+                    coracoes = coracoes + 1;
+                    document.getElementById("qtd-coracao").innerText = coracoes;
+                }
+            </script>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Trabalho escolar de Informática - Colégio Dom Bosco</p>
+    </footer>
+
+</body>
+</html>
